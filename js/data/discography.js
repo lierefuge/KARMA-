@@ -1092,7 +1092,7 @@
     {
       "title": "Yerli Plaka",
       "type": "Albüm",
-      "year": "2007",
+      "year": "2006",
       "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d8/dc/ac/d8dcaca6-7eed-0878-e895-516d4c4f5396/cover.jpg/600x600bb.jpg",
       "tracks": [
         "Yerli Plaka",
