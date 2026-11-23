@@ -386,8 +386,8 @@
    "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/16/a4/f316a48e-63af-09c9-8c03-1d7a3c2bdbb1/mzaf_12273773828136180488.plus.aac.p.m4a"
   },
   "DAYANAMAM": {
-   "a": "https://music.apple.com/tr/album/dayanamam/1789793717?i=1789794379&uo=4",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/e7/25/06e72533-909f-be53-a127-0881f25e4ab0/mzaf_15739491827401740206.plus.aac.p.m4a"
+   "a": "https://music.apple.com/tr/album/dayanamam/1796829947?i=1796830176&uo=4",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/0b/75/d50b75ea-8eb4-d776-c912-ef8aa9e0e313/mzaf_16366518260854421776.plus.aac.p.m4a"
   },
   "Felaket": {
    "a": "https://music.apple.com/tr/album/felaket/1450234047?i=1450234048&uo=4",

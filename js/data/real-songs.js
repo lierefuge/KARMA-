@@ -2334,8 +2334,8 @@
     {
       "title": "DAYANAMAM",
       "artistName": "Murda & Ezhel",
-      "album": "DAYANAMAM - Single",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/ec/20/e0ec206a-92e5-a015-0e9f-c38369f72c17/25UMGIM00340.rgb.jpg/600x600bb.jpg",
+      "album": "DUA",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/fe/a2/cffea26f-ebdc-a6a4-05f6-7a5cc974df69/25UMGIM32534.rgb.jpg/600x600bb.jpg",
       "year": "2025",
       "ms": 202024
     }

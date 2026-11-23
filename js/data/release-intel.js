@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-11-21  ·  15 kayıt (15 tanesi depoda yok)
+   Tarih   : 2026-11-23  ·  14 kayıt (14 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,11 +31,11 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-11-21",
+  "asof": "2026-11-23",
   "window": 30,
   "source": "itunes-lookup-tr",
-  "count": 15,
-  "newCount": 15,
+  "count": 14,
+  "newCount": 14,
   "artistIds": {
    "sehinsah": 736313630,
    "weghrumi": 1564584641,
@@ -75,7 +75,7 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-11-21T02:05:24.375Z"
+  "generated": "2026-11-23T01:31:01.056Z"
  },
  "releases": {
   "sehinsah::cennetten gelen": {
@@ -563,41 +563,6 @@
      "pop",
      "duet",
      "melankolik"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "sehinsah::sodom & gomore": {
-   "title": "Sodom & Gomore",
-   "artistId": "sehinsah",
-   "artistName": "Şehinşah",
-   "album": "Sodom & Gomore - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/99/d9/1c99d964-cc19-bd4b-dd07-1cc6adfac479/0.jpg/600x600bb.jpg",
-   "releaseDate": "2026-10-23",
-   "ms": 178025,
-   "url": "https://music.apple.com/tr/album/sodom-gomore/6819328307?i=6819328316&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/a3/dc/6fa3dc73-81af-c3d3-f9bb-28dc4ed638b1/mzaf_16281985597293035163.plus.aac.p.m4a",
-   "trackArtist": "Şehinşah & Hidra",
-   "isNew": true,
-   "intel": {
-    "genre": "rap",
-    "mood": "Agresif ve Karanlık",
-    "energy": 10,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.95,
-     "traptr": 0.85,
-     "drilltr": 0.2,
-     "newmusic": 0.8,
-     "nightmode": 0.2,
-     "popturkiye": 0
-    },
-    "note": "Agresif lirikalite ve yüksek tempolu altyapıyla öne çıkan sert bir rap düeti.",
-    "tags": [
-     "agresif",
-     "sert rap",
-     "düet"
     ],
     "model": "gemini-3.5-flash",
     "v": 1
