@@ -92,6 +92,7 @@
         if (K.sponsor && K.sponsor.monthly) K.sponsor.monthly();
         if (K.assets && K.assets.monthly) K.assets.monthly();      // v10.28 pasif varlık geliri
         if (K.intl && K.intl.monthly) K.intl.monthly();            // v10.28 yurt dışı telif
+        if (K.label && K.label.monthlyTick) K.label.monthlyTick(); // Label 2.0 aylık maaş & itibar
         if (K.economy.chargeMonthly) K.economy.chargeMonthly();
       }
       K.game.buildChart();

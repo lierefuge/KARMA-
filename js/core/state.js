@@ -531,6 +531,15 @@
 
       /* gündem konuları */
       if (isObj(st.agenda) && Array.isArray(st.agenda.topics)) st.agenda.topics = st.agenda.topics.filter(isObj);
+
+      /* Label 2.0 hijyeni */
+      if (isObj(st.label)) {
+        if (!Array.isArray(st.label.roster)) st.label.roster = [];
+        if (!Array.isArray(st.label.catalog)) st.label.catalog = [];
+        if (st.label.contracts != null && !isObj(st.label.contracts)) st.label.contracts = {};
+        if (st.label.projects != null && !Array.isArray(st.label.projects)) st.label.projects = [];
+        if (st.label.ledger != null && !Array.isArray(st.label.ledger)) st.label.ledger = [];
+      }
     } catch (e) { /* hijyen asla yüklemeyi bozmaz */ }
     return st;
   }

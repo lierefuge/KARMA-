@@ -55,6 +55,7 @@
         level: 1
       };
       s.flags.labelUnlocked = true;
+      K.label.ensureLabel2();
       K.toast("🏢 Şirket kuruldu!", `"${s.label.name}" artık aktif.`, "ok");
       K.save(); K.refresh();
       return true;
@@ -430,6 +431,8 @@
     dailyTick() {
       const s = K.state;
       if (!s.label) return;
+      K.label.ensureLabel2();
+      K.label._advanceProjects();
 
       K.label.power();
       s.label.monthlyStreams = K.label.rosterArtists().reduce((x, ar) => x + ar.monthly, 0);
@@ -491,6 +494,207 @@
             ]), "chat", { topic: "promo_request" });
         }
       }
+    },
+
+    /* ============================================================
+       LABEL 2.0 — Kasa, Sözleşmeler, Projeler ve İtibar
+       ============================================================ */
+    FORMATS: {
+      single: { id: "single", name: "Single", days: 7,  cost: 45000,  mult: 1.0 },
+      ep:     { id: "ep",     name: "EP",     days: 21, cost: 120000, mult: 2.4 },
+      lp:     { id: "lp",     name: "LP",     days: 45, cost: 280000, mult: 5.2 }
+    },
+
+    ensureLabel2() {
+      const s = K.state;
+      if (!s || !s.label) return null;
+      const lb = s.label;
+      if (lb.reputation == null) lb.reputation = lb.power || 22;
+      if (!lb.contracts || typeof lb.contracts !== "object") lb.contracts = {};
+      if (!Array.isArray(lb.projects)) lb.projects = [];
+      if (!Array.isArray(lb.ledger)) lb.ledger = [];
+      (lb.roster || []).forEach(id => {
+        if (!lb.contracts[id]) {
+          lb.contracts[id] = {
+            startDay: lb.foundedDay || s.day || 1,
+            durationDays: 365,
+            royalty: lb.royalty || 30,
+            morale: 70
+          };
+        }
+      });
+      return lb;
+    },
+
+    transferFunds(amount) {
+      const s = K.state;
+      const amt = Math.round(Number(amount) || 0);
+      if (!s.label || amt <= 0) return false;
+      K.label.ensureLabel2();
+      if (!K.economy.canAfford(amt)) {
+        K.toast("Yetersiz kişisel bakiye", `${U.money(amt)} gerekiyor.`, "bad");
+        return false;
+      }
+      K.economy.spend(amt, "label_invest");
+      s.label.funds += amt;
+      s.label.ledger.unshift({ day: s.day, type: "transfer_in", amount: amt });
+      s.label.ledger = s.label.ledger.slice(0, 48);
+      K.toast("🏦 Sermaye aktarıldı", `${U.money(amt)} şirket kasasına eklendi.`, "ok");
+      K.save(); K.refresh();
+      return true;
+    },
+
+    withdrawProfit(amount) {
+      const s = K.state;
+      const amt = Math.round(Number(amount) || 0);
+      if (!s.label || amt <= 0) return false;
+      K.label.ensureLabel2();
+      if ((s.label.funds || 0) < amt) {
+        K.toast("Şirket kasası yetersiz", `Kasada yalnızca ${U.money(s.label.funds || 0)} var.`, "bad");
+        return false;
+      }
+      s.label.funds -= amt;
+      K.economy.earn(amt, "label_income");
+      s.label.ledger.unshift({ day: s.day, type: "withdraw", amount: -amt });
+      s.label.ledger = s.label.ledger.slice(0, 48);
+      K.toast("💸 Kâr çekildi", `${U.money(amt)} kişisel kasana aktarıldı.`, "ok");
+      K.save(); K.refresh();
+      return true;
+    },
+
+    spendLabel(amount, reason) {
+      const s = K.state;
+      const amt = Math.round(Number(amount) || 0);
+      if (!s.label || amt < 0) return false;
+      K.label.ensureLabel2();
+      if ((s.label.funds || 0) < amt) {
+        K.toast("Şirket kasası yetersiz", `${U.money(amt)} gerekiyor — kişisel kasandan sermaye aktar.`, "bad");
+        return false;
+      }
+      s.label.funds -= amt;
+      s.label.ledger.unshift({ day: s.day, type: reason || "expense", amount: -amt });
+      s.label.ledger = s.label.ledger.slice(0, 48);
+      return true;
+    },
+
+    startProject(artistId, opts) {
+      const s = K.state;
+      if (!s.label) return false;
+      K.label.ensureLabel2();
+      const a = K.artistById(artistId);
+      if (!a || !s.label.roster.includes(artistId)) return false;
+      const fmt = K.label.FORMATS[(opts && opts.format) || "single"] || K.label.FORMATS.single;
+      if (!K.label.spendLabel(fmt.cost, "project_" + fmt.id)) return false;
+      const genreMatch = opts && opts.producerGenre && a.genre && opts.producerGenre === a.genre ? 1.25 : 0.95;
+      const quality = U.clamp(50 + K.label.staffBonus().quality + (genreMatch > 1 ? 12 : 0), 20, 100);
+      s.label.projects.push({
+        id: U.uid("proj"),
+        artistId,
+        format: fmt.id,
+        title: (opts && opts.title) || (a.stageName + " — " + fmt.name),
+        startDay: s.day,
+        endDay: s.day + fmt.days,
+        mult: fmt.mult * genreMatch,
+        quality
+      });
+      K.toast("🎬 Proje başlatıldı", `${a.stageName} için ${fmt.name} (${fmt.days} gün).`, "ok");
+      K.save(); K.refresh();
+      return true;
+    },
+
+    _advanceProjects() {
+      const s = K.state;
+      if (!s.label || !Array.isArray(s.label.projects) || !s.label.projects.length) return;
+      const remaining = [];
+      s.label.projects.forEach(p => {
+        if (s.day >= p.endDay) {
+          const a = K.artistById(p.artistId);
+          if (a) {
+            const ceiling = Math.pow(a.popularity || 10, 2) * 700;
+            const gain = 1 + 0.03 * (p.mult || 1);
+            a.monthly = Math.min(Math.round(ceiling * 1.1), Math.round((a.monthly || 1000) * gain));
+            a.popularity = U.clamp((a.popularity || 10) + 0.4 * (p.mult || 1) * ((p.quality || 60) / 60), 0, 99);
+            const entry = K.label.catalogAdd(p.title, p.artistId);
+            if (entry && entry.id) s.label.catalog.push(entry.id);
+            s.label.reputation = U.clamp((s.label.reputation || 22) + 1.5 * (p.mult || 1), 0, 100);
+            const c = s.label.contracts && s.label.contracts[p.artistId];
+            if (c) c.morale = U.clamp((c.morale || 70) + 6, 0, 100);
+          }
+        } else {
+          remaining.push(p);
+        }
+      });
+      s.label.projects = remaining;
+    },
+
+    renewContract(artistId, terms) {
+      const s = K.state;
+      if (!s.label) return false;
+      K.label.ensureLabel2();
+      const c = s.label.contracts[artistId];
+      if (!c) return false;
+      if ((c.morale || 70) < 45) {
+        K.toast("Yenileme reddedildi", "Sanatçının morali çok düşük (< 45).", "bad");
+        return false;
+      }
+      c.startDay = s.day;
+      c.durationDays = (terms && terms.durationDays) || 365;
+      if (terms && terms.royalty != null) c.royalty = U.clamp(terms.royalty, 10, 60);
+      c.morale = U.clamp((c.morale || 70) + 8, 0, 100);
+      K.toast("📝 Sözleşme yenilendi", "Yeni dönem başladı.", "ok");
+      K.save(); K.refresh();
+      return true;
+    },
+
+    terminateContract(artistId) {
+      const s = K.state;
+      if (!s.label) return false;
+      K.label.ensureLabel2();
+      const c = s.label.contracts[artistId];
+      const a = K.artistById(artistId);
+      if (!c || !a) return false;
+      const remRatio = Math.max(0, ((c.startDay + c.durationDays) - s.day) / (c.durationDays || 365));
+      const fee = Math.round(remRatio * Math.max(25000, (a.monthly || 1000) * 0.15));
+      if (fee > 0 && !K.label.spendLabel(fee, "termination_fee")) return false;
+      s.label.roster = s.label.roster.filter(id => id !== artistId);
+      delete s.label.contracts[artistId];
+      K.toast("📄 Sözleşme feshedildi", `${a.stageName} kadrodan ayrıldı.`, "warn");
+      K.save(); K.refresh();
+      return true;
+    },
+
+    monthlyTick() {
+      const s = K.state;
+      if (!s.label) return;
+      K.label.ensureLabel2();
+      let salary = 0;
+      Object.keys(K.label.STAFF).forEach(role => {
+        const lvl = K.label.staffLevel(role);
+        if (lvl > 0) salary += Math.round(lvl * K.label.STAFF[role].base * 0.045);
+      });
+      if (salary > 0) {
+        if ((s.label.funds || 0) >= salary) {
+          s.label.funds -= salary;
+          s.label.ledger.unshift({ day: s.day, type: "salaries", amount: -salary });
+        } else {
+          s.label.funds = 0;
+          s.label.ledger.unshift({ day: s.day, type: "salaries_partial", amount: 0 });
+          Object.keys(s.label.contracts).forEach(id => {
+            const c = s.label.contracts[id];
+            if (c) c.morale = U.clamp((c.morale || 70) - 8, 0, 100);
+          });
+          K.toast("⚠️ Maaş ödenemedi", "Şirket kasası boşaldı; kadro morali düştü.", "bad");
+        }
+        s.label.ledger = s.label.ledger.slice(0, 48);
+      }
+      const roster = K.label.rosterArtists();
+      const avgMorale = roster.length
+        ? roster.reduce((sum, a) => sum + ((s.label.contracts[a.id] && s.label.contracts[a.id].morale) || 70), 0) / roster.length
+        : 70;
+      const avgPop = roster.length
+        ? roster.reduce((sum, a) => sum + (a.popularity || 10), 0) / roster.length
+        : 20;
+      s.label.reputation = U.clamp(Math.round(avgPop * 0.5 + avgMorale * 0.3 + Math.min(20, (s.label.catalog || []).length)), 0, 100);
     }
   };
 

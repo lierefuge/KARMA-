@@ -47,10 +47,10 @@ jobs:
       - name: Node kur
         uses: actions/setup-node@v4
         with:
-          node-version: "24"
+          node-version: "22"
 
       - name: Bağımlılıklar (jsdom)
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
 
       # NOT: blok skalar (|) kullanılmalı. Düz `run: node -p "'KARMA sürüm: ' …"`
       # biçiminde metin içindeki ": " YAML tarafından nested mapping sanılır
@@ -59,8 +59,14 @@ jobs:
         run: |
           node -p "'KARMA sürüm: ' + require('./package.json').version"
 
-      - name: Tam doğrulama (12 adım)
+      - name: Tek dosya build (KARMA-Oyun.html)
+        run: npm run build
+
+      - name: Tam doğrulama (npm run verify)
         run: npm run verify
+
+      - name: Label 2.0 smoke testi
+        run: node tools/smoke-label.js
 
       - name: Hata durumunda özet
         if: failure()
