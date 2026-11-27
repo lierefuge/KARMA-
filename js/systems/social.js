@@ -572,13 +572,28 @@
     /* ---------------- günlük tick ---------------- */
     dailyTick() {
       const s = K.state;
-      // gönderi etkileşimi büyür
+      // gönderi etkileşimi büyür + Keşfet/FYP algoritması
       Object.keys(s.feed).forEach(pf => {
         (s.feed[pf] || []).forEach(post => {
-          const growth = post.mine ? (0.05 + s.player.popularity / 900) : 0.03;
+          const age = Math.max(0, s.day - (post.day || s.day));
+          const isAlgoPlatform = pf === "tiktok" || pf === "instagram" || pf === "youtube";
+          const algoMult = (post.mine && isAlgoPlatform && age <= 7 && post.fyp) ? 1.8 : 1.0;
+          const growth = (post.mine ? (0.05 + s.player.popularity / 900) : 0.03) * algoMult;
           post.likes = Math.round(post.likes * (1 + growth) + U.rand(0, 5));
           post.comments = Math.round(post.comments * (1 + growth * 0.7));
           post.shares = Math.round(post.shares * (1 + growth * 0.5));
+          if (post.mine && isAlgoPlatform && age <= 5 && !post.fyp && post.likes >= 40 && U.chance(0.18)) {
+            post.fyp = true;
+            const folGain = Math.round(15 + (post.likes * 0.15));
+            if (pf === "tiktok") s.player.tiktok = (s.player.tiktok || 0) + folGain;
+            else if (pf === "instagram") s.player.ig = (s.player.ig || 0) + folGain;
+            else if (pf === "youtube") s.player.ytSubs = (s.player.ytSubs || 0) + Math.round(folGain * 0.6);
+            if (post.songId) {
+              const linked = (s.player.songs || []).find(sg => sg.id === post.songId);
+              if (linked) linked.marketing = (linked.marketing || 0) + 250;
+            }
+            K.toast("🚀 Keşfet / FYP!", `${pf.toUpperCase()} gönderin keşfete düştü (+${folGain} takipçi).`, "ok");
+          }
         });
         // yeni NPC gönderileri (sanatçının kendi sesiyle)
         if (U.chance(0.7)) {

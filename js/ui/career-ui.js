@@ -5038,6 +5038,11 @@ div class="chart-row ${e.mine ? "me" : ""}">
       }
       else if (act === "found-label") K.label.found(U.qs("#lbl-name").value.trim());
       else if (act === "invest-label") K.label.invest(+btn.dataset.amount);
+      else if (act === "label-transfer") K.label.transferFunds(+btn.dataset.amount);
+      else if (act === "label-withdraw") K.label.withdrawProfit(+btn.dataset.amount);
+      else if (act === "label-project") K.label.startProject(btn.dataset.artist, { format: btn.dataset.format || "single" });
+      else if (act === "label-renew") K.label.renewContract(btn.dataset.artist);
+      else if (act === "label-terminate") K.label.terminateContract(btn.dataset.artist);
       else if (act === "contract") K.careerUI.openContractModal(btn.dataset.artist);
       else if (act === "roster-release") K.label.releaseForArtist(btn.dataset.artist);
       else if (act === "open-dm") K.phone.openApp("messages", { artistId: btn.dataset.artist });

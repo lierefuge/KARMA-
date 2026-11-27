@@ -549,8 +549,11 @@
   function compactState(state) {
     const copy = Object.assign({}, state);
     copy.history = (copy.history || []).slice(-120);
+    copy.notifications = (copy.notifications || []).slice(-60);
+    copy.offers = (copy.offers || []).slice(-40);
     copy.player = Object.assign({}, state.player);
     copy.player.dailyHistory = (copy.player.dailyHistory || []).slice(-40);
+    if (Array.isArray(copy.player.payouts)) copy.player.payouts = copy.player.payouts.slice(-60);
     copy.feed = {};
     Object.keys(state.feed || {}).forEach(function (pf) {
       copy.feed[pf] = (state.feed[pf] || []).slice(0, 12);

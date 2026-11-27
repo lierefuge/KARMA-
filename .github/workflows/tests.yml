@@ -50,7 +50,7 @@ jobs:
           node-version: "22"
 
       - name: Bağımlılıklar (jsdom)
-        run: npm ci --no-audit --no-fund
+        run: npm install --no-audit --no-fund
 
       # NOT: blok skalar (|) kullanılmalı. Düz `run: node -p "'KARMA sürüm: ' …"`
       # biçiminde metin içindeki ": " YAML tarafından nested mapping sanılır

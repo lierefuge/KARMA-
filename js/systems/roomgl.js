@@ -198,6 +198,13 @@
 
   function mount(canvas) {
     if (!canvas || !canvas.getContext) { state.ok = false; return false; }
+    if (!canvas._karmaCtxBound) {
+      canvas._karmaCtxBound = true;
+      canvas.addEventListener("webglcontextlost", function (e) {
+        if (e && e.preventDefault) e.preventDefault();
+        state.ok = false;
+      });
+    }
     const gl = canvas.getContext && (canvas.getContext("webgl") || canvas.getContext("experimental-webgl"));
     if (!gl) { state.ok = false; return false; }
     const vs = compile(gl, gl.VERTEX_SHADER, VS), fs = compile(gl, gl.FRAGMENT_SHADER, FS);
