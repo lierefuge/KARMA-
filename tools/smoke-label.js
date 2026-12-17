@@ -254,4 +254,9 @@ function run() {
   if (runtime.length) { console.log("\n⚠️ RUNTIME"); Array.from(new Set(runtime)).slice(0, 6).forEach(e => console.log("   · " + e)); }
   if (!fail.length && !runtime.length) console.log("\n✅ ŞİRKET EKONOMİSİ TEMİZ");
   else process.exitCode = 1;
+
+  /* jsdom zamanlayıcıları süreci açık tutuyordu (test bitmiyor, CI zaman aşımına
+     düşüyordu): pencereyi kapat ve çık. */
+  try { dom.window.close(); } catch (e) {}
+  setTimeout(() => process.exit(process.exitCode || 0), 20);
 }

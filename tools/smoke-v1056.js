@@ -69,7 +69,10 @@ function run() {
   /* davranış: gün 1 gerçek bugün, gün 400 bir yıl sonrası */
   const d1 = K.util.dateForDay(1), d400 = K.util.dateForDay(400);
   ok("A6 · gün 1 = gerçek başlangıç yılı", d1.y === new Date().getFullYear(), "y=" + d1.y);
-  ok("A7 · gün 400 yılı gerçek takvimi izler", d400.y === d1.y + 1, d1.y + " → " + d400.y);
+  /* Beklenen yıl, başlangıç tarihine göre bağımsızca hesaplanır: yılın son
+     haftalarında başlayan kariyerde gün 400 iki yıl sonraya düşebilir. */
+  const exp400 = new Date(d1.y, d1.m - 1, d1.dayOfMonth + 399).getFullYear();
+  ok("A7 · gün 400 yılı gerçek takvimi izler", d400.y === exp400, d1.y + " → " + d400.y + " (beklenen " + exp400 + ")");
 
   /* =========================================================
      B) EKONOMİ — YouTube · enflasyon · vergi

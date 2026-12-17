@@ -203,6 +203,10 @@ function runProfile(K, prof, days) {
   K.state.player.age = 19;          // yetişkin: yan işler erişilebilir
   K.state.player.birth = null;
   K.state.started = true;
+  /* Tekrarlanabilirlik: oyun gerçek bugünden başlar (dateStart = todayISO),
+     festival/ödül takvimi de buna bağlıdır; sabitlemezsek aynı kod farklı
+     günlerde farklı bulgu verir. Sabit bir başlangıç günü kullan. */
+  K.state.dateStart = argOf("start", "2026-01-05");
 
   const ledger = { in: {}, out: {} };
   installLedger(K, ledger);
