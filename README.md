@@ -4,22 +4,33 @@ Türk müzik endüstrisinde kendi sanatçı kariyerini kurduğun, tarayıcıda �
 bir simülasyon. İlk kaydını hazırla, yayınlarını dağıt, dinleyici kazan,
 sanatçılarla ilişki kur ve kariyerin büyüdükçe kendi müzik şirketini yönet.
 
-## v10.71.0 — Stüdyo odası ve WebGL motoru
+## v10.75.0 — Kampanya ölçümü, içerik takvimi ve SoundCloud
+
+Son sürümler çıkış sonrası dönemi ölçülebilir hâle getirdi:
+
+- **Fan kohort döngüsü (v10.72):** Takipçiler 6 kaynaktan gelir, kaynağa göre
+  sadakat taşır; son 30 günün girişi ve çıkışı Fanbase → Kohortlar sekmesinde.
+- **Kampanya panosu (v10.73):** Kanal bazında harcama, dinlenme ve gelir atfı,
+  takipçiden kohorta dönüşüm ve getiri (×) göstergesi.
+- **İçerik takvimi (v10.74):** Platform, format ve gün planı; doygunluk uyarısı;
+  kampanya harcamasıyla tempo bağı ve tek dokunuşluk önerilen takvim.
+- **SoundCloud (v10.75):** Gerçek filtre, arama ve kitaplık.
+
+Ayrıntılar [güncelleme arşivinde](docs/update-history.md).
+
+### v10.71 — Stüdyo odası ve WebGL motoru
 
 Stüdyo artık bir oda: **8 slot** ve **20+ eşya** satın alınır, yerleştirilir,
 15° adımlarla döndürülür ve sürükle-bırak ile taşınır. Eşyanın etkisi tek bir
 kaynaktan (`effects()`) gelir: takılı eşyaların **kalite** toplamı kayıt kalitesine,
-**konfor** toplamı seans yorgunluğuna (0,75–1 çarpanı) yansır. Yerden alıp masaya
-koyabilirsin; eşyanın katmanı `floor` ile `desk` arasında değişir.
+**konfor** toplamı seans yorgunluğuna (0,75–1 çarpanı) yansır.
 
-v10.71 sahneyi kendi **WebGL motorumuza** taşıdı (`js/systems/roomgl.js`, ~14 KB,
-harici kütüphane yok): serbest kamera (sürükle = yörünge, tekerlek = zoom), gerçek
-geometri (kutu/silindir/küre/düzlem), Lambert ışık ve zemin gölgesi, projeksiyonla
-eşya seçimi, ışın-ızgara kesişimiyle sürükle-bırak. Motor **durum tutmaz** — konum
-yüzdeleri aynen saklandığı için eski kayıtlar geçerli kalır; WebGL yoksa oyun CSS
-izometrik sahneyle çalışmaya devam eder.
+Sahne kendi **WebGL motorumuzda** çizilir (`js/systems/roomgl.js`, harici
+kütüphane yok): serbest kamera, gerçek geometri, ışık ve gölge, sürükle-bırak.
+Motor durum tutmadığı için eski kayıtlar geçerli kalır; WebGL yoksa oyun CSS
+izometrik sahneyle çalışır.
 
-Sürüm notları v10.67 ve sonrası için [güncelleme arşivinde](docs/update-history.md).
+Önceki sürüm notları için [güncelleme arşivine](docs/update-history.md) bak.
 Telefon uygulamalarının (Instagram, YouTube, X, TikTok) yenilenişi v10.68'de
 yapıldı: akışlar, hikâyeler, Reels, Shorts ve gönderi oluşturma oyun kaydında
 korunur. Bu uygulamalar kariyer simülasyonunun parçasıdır; gerçek sosyal ağ

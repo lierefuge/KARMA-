@@ -133,9 +133,12 @@ body::before {
   border: 1px solid var(--stroke);
   border-radius: var(--radius-s);
   min-width: 92px;
+  /* kutu daralıp değeri (ör. "13 Aralık 2026") alt satıra kırmasın:
+     yer yoksa şerit yatay kayar */
+  flex: 0 0 auto;
 }
-.stat-label { font-size: 8.5px; letter-spacing: 1.2px; color: var(--text-3); font-weight: 700; }
-.stat-value { font-size: 15px; font-weight: 800; letter-spacing: 0.3px; }
+.stat-label { font-size: 8.5px; letter-spacing: 1.2px; color: var(--text-3); font-weight: 700; white-space: nowrap; }
+.stat-value { font-size: 15px; font-weight: 800; letter-spacing: 0.3px; white-space: nowrap; }
 .stat-value.money { color: var(--money); }
 
 .topbar-actions { display: flex; gap: 10px; align-items: center; }
