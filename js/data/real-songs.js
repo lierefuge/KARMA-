@@ -1159,7 +1159,7 @@
       "title": "PEAK POINT",
       "artistName": "Ohash & Şehinşah",
       "album": "PEAK POINT - Single",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/0d/c9/560dc9b0-e77c-976b-ba86-fe4f5d25e091/cover.jpg/600x600bb.jpg",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/51/32/d2513234-a367-6dc1-5fd6-1f284f82fc96/0.jpg/600x600bb.jpg",
       "year": "2024",
       "ms": 212800
     },
@@ -1343,7 +1343,7 @@
       "title": "Yeşil",
       "artistName": "Veron Algos, Şehinşah & Artz",
       "album": "Yeşil - Single",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/5b/06/385b0603-5321-6829-cbdd-ed977e09ae79/cover.jpg/600x600bb.jpg",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/86/cf/5d86cf36-69d8-772c-7b18-bebcf8785102/0.jpg/600x600bb.jpg",
       "year": "2016",
       "ms": 141688
     },
@@ -2334,8 +2334,8 @@
     {
       "title": "DAYANAMAM",
       "artistName": "Murda & Ezhel",
-      "album": "DUA",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/fe/a2/cffea26f-ebdc-a6a4-05f6-7a5cc974df69/25UMGIM32534.rgb.jpg/600x600bb.jpg",
+      "album": "DAYANAMAM - Single",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/ec/20/e0ec206a-92e5-a015-0e9f-c38369f72c17/25UMGIM00340.rgb.jpg/600x600bb.jpg",
       "year": "2025",
       "ms": 202024
     }
@@ -4136,8 +4136,8 @@
     {
       "title": "Gidenlerden (Mustafa Sandal Saygı 1)",
       "artistName": "Melek Mosso & Mustafa Sandal",
-      "album": "Gidenlerden (Mustafa Sandal Saygı 1) - Single",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/77/fe/0e77fe74-2b3c-b2ab-8d86-1d6a1bdd4c01/cover.jpg/600x600bb.jpg",
+      "album": "Mustafa Sandal Saygı 1",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/ef/37/91ef3718-d087-cfd8-5149-1df177b3ea33/cover.jpg/600x600bb.jpg",
       "year": "2026",
       "ms": 202000
     },

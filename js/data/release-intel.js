@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-11-23  ·  14 kayıt (14 tanesi depoda yok)
+   Tarih   : 2026-12-18  ·  19 kayıt (19 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,11 +31,11 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-11-23",
+  "asof": "2026-12-18",
   "window": 30,
   "source": "itunes-lookup-tr",
-  "count": 14,
-  "newCount": 14,
+  "count": 19,
+  "newCount": 19,
   "artistIds": {
    "sehinsah": 736313630,
    "weghrumi": 1564584641,
@@ -75,9 +75,485 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-11-23T01:31:01.056Z"
+  "generated": "2026-12-18T00:23:09.139Z"
  },
  "releases": {
+  "contra::ulan bana mı diyor?": {
+   "title": "Ulan bana mı diyor?",
+   "artistId": "contra",
+   "artistName": "Contra",
+   "album": "Ulan bana mı diyor? - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/46/e4/a046e40c-a692-3c99-48ae-4bd88c3dc033/711641597933.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-17",
+   "ms": 121236,
+   "url": "https://music.apple.com/tr/album/ulan-bana-m%C4%B1-diyor/6848685749?i=6848685754&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/8f/ba/598fbaf8-f94c-5f62-c641-a1d8974c7f86/mzaf_2733638295358187623.plus.aac.p.m4a",
+   "trackArtist": "Contra",
+   "isNew": true,
+   "intel": {
+    "genre": "rap",
+    "mood": "aggressive",
+    "energy": 8,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.95,
+     "traptr": 0.7,
+     "drilltr": 0.2,
+     "newmusic": 0.9,
+     "nightmode": 0.1,
+     "popturkiye": 0.1
+    },
+    "note": "Contra'nın kendine has agresif vokali ve dinamik altyapısıyla öne çıkan rap parçası.",
+    "tags": [
+     "türkçe rap",
+     "agresif",
+     "hip hop"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "khontkar::bıg boy flex (sengun)": {
+   "title": "BIG BOY FLEX (SENGUN)",
+   "artistId": "khontkar",
+   "artistName": "Khontkar",
+   "album": "BIG BOY FLEX (SENGUN) - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/13/d9/6913d9dc-f796-030f-f1b2-812905d355d5/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-15",
+   "ms": 109056,
+   "url": "https://music.apple.com/tr/album/big-boy-flex-sengun/6843041059?i=6843041435&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/61/df/a861dfd2-b5ff-1a7c-d938-87007debd9bf/mzaf_18326787475546088021.plus.aac.p.m4a",
+   "trackArtist": "Khontkar",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "energetic",
+    "energy": 9,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.95,
+     "drilltr": 0.3,
+     "newmusic": 0.9,
+     "nightmode": 0.2,
+     "popturkiye": 0.1
+    },
+    "note": "Khontkar'dan sert bass'lar ve baskın ritimlerle dolu modern bir trap örneği.",
+    "tags": [
+     "trap",
+     "banger",
+     "flex"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "sila::bazen (elektra)": {
+   "title": "Bazen (Elektra)",
+   "artistId": "sila",
+   "artistName": "Sıla",
+   "album": "Elektra",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/5c/f9/685cf9c6-3923-db7f-8a2e-ffcf5dab5e0a/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-11",
+   "ms": 200250,
+   "url": "https://music.apple.com/tr/album/bazen-elektra/6832953276?i=6832953785&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/04/0d/ec040dbb-3564-3b6a-02d4-c8136a93c3c5/mzaf_14235161166518712238.plus.aac.p.m4a",
+   "trackArtist": "Sıla & Tolga Şanlı",
+   "isNew": true,
+   "intel": {
+    "genre": "pop",
+    "mood": "melancholic",
+    "energy": 4,
+    "tempo": "slow",
+    "fit": {
+     "rapturkiye": 0.1,
+     "traptr": 0,
+     "drilltr": 0,
+     "newmusic": 0.85,
+     "nightmode": 0.8,
+     "popturkiye": 0.9
+    },
+    "note": "Sıla ve Tolga Şanlı ortaklığından duygusal, akustik hissi yüksek zarif bir pop eser.",
+    "tags": [
+     "türkçe pop",
+     "duygusal",
+     "akustik"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "sehinsah::canım anam": {
+   "title": "Canım Anam",
+   "artistId": "sehinsah",
+   "artistName": "Şehinşah",
+   "album": "Canım Anam - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/55/fd/8b55fd58-2a4f-18d2-1f10-ed3122037040/0.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-11",
+   "ms": 165017,
+   "url": "https://music.apple.com/tr/album/can%C4%B1m-anam/6839239589?i=6839239590&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/d0/f5/b1d0f5f5-a2b2-3413-74ba-719b2d8d4fcb/mzaf_12595964045890735870.plus.aac.p.m4a",
+   "trackArtist": "Şehinşah",
+   "isNew": true,
+   "intel": {
+    "genre": "rap",
+    "mood": "emotional",
+    "energy": 6,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.9,
+     "traptr": 0.5,
+     "drilltr": 0.2,
+     "newmusic": 0.85,
+     "nightmode": 0.7,
+     "popturkiye": 0.2
+    },
+    "note": "Şehinşah'ın özgün lirikalitesi ve melankolik melodileri birleştirdiği duygusal rap çalışma",
+    "tags": [
+     "türkçe rap",
+     "melankolik",
+     "lirikal"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "sila::evvel ezel (elektra)": {
+   "title": "Evvel Ezel (Elektra)",
+   "artistId": "sila",
+   "artistName": "Sıla",
+   "album": "Elektra",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/5c/f9/685cf9c6-3923-db7f-8a2e-ffcf5dab5e0a/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-11",
+   "ms": 182016,
+   "url": "https://music.apple.com/tr/album/evvel-ezel-elektra/6832953276?i=6832953493&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/59/f8/dd59f891-5434-7d80-0fd3-d942f93ad849/mzaf_9387045842991271515.plus.aac.p.m4a",
+   "trackArtist": "Sıla & Tolga Şanlı",
+   "isNew": true,
+   "intel": {
+    "genre": "pop",
+    "mood": "calm",
+    "energy": 3,
+    "tempo": "slow",
+    "fit": {
+     "rapturkiye": 0.1,
+     "traptr": 0,
+     "drilltr": 0,
+     "newmusic": 0.85,
+     "nightmode": 0.85,
+     "popturkiye": 0.85
+    },
+    "note": "Sakin atmosferi ve derin vokal icrasıyla öne çıkan gece dinlemelik pop düzenlemesi.",
+    "tags": [
+     "türkçe pop",
+     "sakin",
+     "gece"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "khontkar::gelmez": {
+   "title": "GELMEZ",
+   "artistId": "khontkar",
+   "artistName": "Khontkar",
+   "album": "GELMEZ - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/fb/d6/55fbd6e2-4fe6-9632-0a22-11b8a8942f17/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-10",
+   "ms": 137500,
+   "url": "https://music.apple.com/tr/album/gelmez/6844993334?i=6844993345&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/75/e3/9975e3c0-2a24-dbcc-a72f-2a438fcc3526/mzaf_1697247387723766882.plus.aac.p.m4a",
+   "trackArtist": "Khontkar, Tuby & Keskin",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "dark",
+    "energy": 8,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.9,
+     "drilltr": 0.4,
+     "newmusic": 0.85,
+     "nightmode": 0.4,
+     "popturkiye": 0.1
+    },
+    "note": "Khontkar, Tuby ve Keskin iş birliğiyle karanlık atmosferli sert bir trap parçası.",
+    "tags": [
+     "trap",
+     "karanlık",
+     "düet"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "sehinsah::istemiyorum": {
+   "title": "İstemiyorum",
+   "artistId": "sehinsah",
+   "artistName": "Şehinşah",
+   "album": "İstemiyorum - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/54/05/dc54051b-210e-a98f-6f13-7227ac83e7bf/0.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-04",
+   "ms": 162989,
+   "url": "https://music.apple.com/tr/album/i-stemiyorum/6835952966?i=6835952967&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/58/a2/6258a2a5-954a-be2b-b5a2-503d84def4fd/mzaf_9534373443400149970.plus.aac.p.m4a",
+   "trackArtist": "Şehinşah",
+   "isNew": true,
+   "intel": {
+    "genre": "rap",
+    "mood": "aggressive",
+    "energy": 8,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.95,
+     "traptr": 0.8,
+     "drilltr": 0.2,
+     "newmusic": 0.9,
+     "nightmode": 0.3,
+     "popturkiye": 0.1
+    },
+    "note": "Şehinşah'ın kendine has vokal üslubu ve dinamik altyapısıyla öne çıkan yüksek enerjili rap",
+    "tags": [
+     "rap",
+     "türkçe rap",
+     "hip-hop"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "mavi::øutro": {
+   "title": "øutro",
+   "artistId": "mavi",
+   "artistName": "Mavi",
+   "album": "øutro - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/23/91/aa2391e7-2a0f-897d-bed6-c98979d80804/711641439622.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-04",
+   "ms": 128000,
+   "url": "https://music.apple.com/tr/album/%C3%B8utro/6842419919?i=6842420108&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/e1/67/51e167ff-a508-2e5e-ab72-8ff8d812a09d/mzaf_15882237589547604748.plus.aac.p.m4a",
+   "trackArtist": "Mavi",
+   "isNew": true,
+   "intel": {
+    "genre": "rnb",
+    "mood": "melancholic",
+    "energy": 4,
+    "tempo": "slow",
+    "fit": {
+     "rapturkiye": 0.5,
+     "traptr": 0.4,
+     "drilltr": 0.1,
+     "newmusic": 0.85,
+     "nightmode": 0.9,
+     "popturkiye": 0.3
+    },
+    "note": "Mavi'nin duygusal vokalleri ve atmosferik altyapısıyla geceye uygun melankolik bir R&B kap",
+    "tags": [
+     "r&b",
+     "melankolik",
+     "gece"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "deryaulug::yansıma (senfonik versiyon)": {
+   "title": "Yansıma (Senfonik Versiyon)",
+   "artistId": "deryaulug",
+   "artistName": "Derya Uluğ",
+   "album": "Yansıma (Senfonik Versiyon) - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/48/8f/5c488fdf-2263-9c99-a974-4dbaa35500b5/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-03",
+   "ms": 171356,
+   "url": "https://music.apple.com/tr/album/yans%C4%B1ma-senfonik-versiyon/6842608129?i=6842608138&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/37/0d/e1370da4-bade-511f-0368-d715647942af/mzaf_13154726862796346314.plus.aac.p.m4a",
+   "trackArtist": "Derya Uluğ & Asil Gök",
+   "isNew": true,
+   "intel": {
+    "genre": "pop",
+    "mood": "dramatic",
+    "energy": 6,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0,
+     "traptr": 0,
+     "drilltr": 0,
+     "newmusic": 0.8,
+     "nightmode": 0.5,
+     "popturkiye": 0.9
+    },
+    "note": "Derya Uluğ ve Asil Gök düetinin senfonik düzenlemelerle zenginleştirilmiş görkemli versiyo",
+    "tags": [
+     "pop",
+     "senfonik",
+     "düet"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "lvbelc5::askımı supurduler": {
+   "title": "ASKIMI SUPURDULER",
+   "artistId": "lvbelc5",
+   "artistName": "Lvbel C5",
+   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-11-27",
+   "ms": 115500,
+   "url": "https://music.apple.com/tr/album/askimi-supurduler/6839169118?i=6839169226&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/44/3b/c4443b7b-b3a4-a358-7f23-4c5963e438ba/mzaf_8547106759515468002.plus.aac.p.m4a",
+   "trackArtist": "Lvbel C5 & AKDO",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "energetic",
+    "energy": 9,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.9,
+     "traptr": 0.95,
+     "drilltr": 0.3,
+     "newmusic": 0.8,
+     "nightmode": 0.2,
+     "popturkiye": 0.2
+    },
+    "note": "Lvbel C5 ve AKDO'dan kulüp atmosferine uygun, hareketli ve sert beat'lere sahip bir trap p",
+    "tags": [
+     "trap",
+     "türkçe trap",
+     "enerjik"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "lvbelc5::ayşe fatma": {
+   "title": "AYŞE FATMA",
+   "artistId": "lvbelc5",
+   "artistName": "Lvbel C5",
+   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-11-27",
+   "ms": 97431,
+   "url": "https://music.apple.com/tr/album/ays-e-fatma/6839169118?i=6839169444&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/06/d7/db06d702-4d9a-bfcf-9682-6b908c64599c/mzaf_12037563429899065206.plus.aac.p.m4a",
+   "trackArtist": "Lvbel C5 & AKDO",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "playful",
+    "energy": 8,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.9,
+     "drilltr": 0.2,
+     "newmusic": 0.8,
+     "nightmode": 0.2,
+     "popturkiye": 0.3
+    },
+    "note": "Akılda kalıcı nakaratı ve bass ağırlıklı prodüksiyonuyla öne çıkan eğlenceli bir trap çalı",
+    "tags": [
+     "trap",
+     "eğlenceli",
+     "bass"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "lvbelc5::bı̇znıs mı̇znıs": {
+   "title": "BİZNIS MİZNIS",
+   "artistId": "lvbelc5",
+   "artistName": "Lvbel C5",
+   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-11-27",
+   "ms": 106466,
+   "url": "https://music.apple.com/tr/album/bi-znis-mi-znis/6839169118?i=6839169122&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/0c/5b/0e0c5bb6-5d59-1435-cdf2-483df391d2e6/mzaf_4469146491607456851.plus.aac.p.m4a",
+   "trackArtist": "Lvbel C5, AKDO & Artz",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "confident",
+    "energy": 9,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.9,
+     "traptr": 0.95,
+     "drilltr": 0.4,
+     "newmusic": 0.8,
+     "nightmode": 0.2,
+     "popturkiye": 0.1
+    },
+    "note": "Artz, AKDO ve Lvbel C5 ortaklığından çıkan, yüksek tempolu ve iddialı bir trap marşı.",
+    "tags": [
+     "trap",
+     "hip-hop",
+     "yüksek tempo"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "lvbelc5::dı̇sko partı̇zane": {
+   "title": "DİSKO PARTİZANE",
+   "artistId": "lvbelc5",
+   "artistName": "Lvbel C5",
+   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-11-27",
+   "ms": 110715,
+   "url": "https://music.apple.com/tr/album/di-sko-parti-zane/6839169118?i=6839169218&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/3e/34/ab3e34d7-b7ba-4148-5c2e-6dc753c16014/mzaf_16708739908366675032.plus.aac.p.m4a",
+   "trackArtist": "Lvbel C5 & AKDO",
+   "isNew": true,
+   "intel": null
+  },
+  "sila::makaslı film (elektra)": {
+   "title": "Makaslı Film (Elektra)",
+   "artistId": "sila",
+   "artistName": "Sıla",
+   "album": "Elektra",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/5c/f9/685cf9c6-3923-db7f-8a2e-ffcf5dab5e0a/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-11-27",
+   "ms": 215317,
+   "url": "https://music.apple.com/tr/album/makasl%C4%B1-film-elektra/6832953276?i=6832953502&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/ff/b8/54ffb892-c91b-ea3e-4c6b-335a5691a344/mzaf_11653312509461044663.plus.aac.p.m4a",
+   "trackArtist": "Sıla & Tolga Şanlı",
+   "isNew": true,
+   "intel": null
+  },
+  "lvbelc5::saldır saldır": {
+   "title": "SALDIR SALDIR",
+   "artistId": "lvbelc5",
+   "artistName": "Lvbel C5",
+   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-11-27",
+   "ms": 154024,
+   "url": "https://music.apple.com/tr/album/saldir-saldir/6839169118?i=6839169134&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/ab/ac/9cabacd5-d993-7a0e-d636-f130b668fbdc/mzaf_8127212374914544265.plus.aac.p.m4a",
+   "trackArtist": "Lvbel C5, AKDO & İsmail YK",
+   "isNew": true,
+   "intel": null
+  },
+  "lvbelc5::spotıfy yemeğı̇": {
+   "title": "SPOTIFY YEMEĞİ",
+   "artistId": "lvbelc5",
+   "artistName": "Lvbel C5",
+   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-11-27",
+   "ms": 126583,
+   "url": "https://music.apple.com/tr/album/spotify-yemeg-i/6839169118?i=6839169212&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/2a/5c/1e2a5c54-2774-6739-3ad8-c317805f233e/mzaf_8286271605667092833.plus.aac.p.m4a",
+   "trackArtist": "Lvbel C5 & AKDO",
+   "isNew": true,
+   "intel": null
+  },
   "sehinsah::cennetten gelen": {
    "title": "CENNETTEN GELEN",
    "artistId": "sehinsah",
@@ -178,391 +654,6 @@
      "trap",
      "sert",
      "hiphop"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "lilzey::nejat_isler.mp3": {
-   "title": "nejat_isler.mp3",
-   "artistId": "lilzey",
-   "artistName": "Lil Zey",
-   "album": "nejat_isler.mp3 - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/28/bd/8f28bdea-c4e4-ffd9-5b28-e6380fdef50b/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-13",
-   "ms": 159040,
-   "url": "https://music.apple.com/tr/album/nejat-isler-mp3/6827094961?i=6827095191&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/32/bb/7032bb43-1b45-4c4b-1863-89c9bc29d3b0/mzaf_8764265305343197722.plus.aac.p.m4a",
-   "trackArtist": "Lil Zey",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "karanlık",
-    "energy": 7,
-    "tempo": "mid",
-    "fit": {
-     "rapturkiye": 0.8,
-     "traptr": 0.9,
-     "drilltr": 0.2,
-     "newmusic": 0.9,
-     "nightmode": 0.8,
-     "popturkiye": 0.1
-    },
-    "note": "Lil Zey'in hipnotik vokalleriyle öne çıkan melankolik ve modern bir trap parçası.",
-    "tags": [
-     "trap",
-     "melankolik",
-     "gece"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "sehinsah::niagara": {
-   "title": "Niagara",
-   "artistId": "sehinsah",
-   "artistName": "Şehinşah",
-   "album": "Niagara - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/a5/3e/4ba53e75-a6ff-68b4-e8b3-2ca903487cd7/0.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-13",
-   "ms": 218182,
-   "url": "https://music.apple.com/tr/album/niagara/6828498154?i=6828498155&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/e6/8b/a4e68b59-eb7e-9b26-9881-44c9f4b33d7d/mzaf_8674763340072503672.plus.aac.p.m4a",
-   "trackArtist": "Şehinşah",
-   "isNew": true,
-   "intel": {
-    "genre": "rap",
-    "mood": "enerjik",
-    "energy": 8,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.9,
-     "traptr": 0.8,
-     "drilltr": 0.3,
-     "newmusic": 0.9,
-     "nightmode": 0.4,
-     "popturkiye": 0.1
-    },
-    "note": "Şehinşah'ın kendine has flow'ları ve yüksek enerjili beat'leriyle dinamik bir çalışma.",
-    "tags": [
-     "rap",
-     "dinamik",
-     "flow"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "saniser::sağ kalır insan": {
-   "title": "Sağ Kalır İnsan",
-   "artistId": "saniser",
-   "artistName": "Şanışer",
-   "album": "Sağ Kalır İnsan - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/6e/64/196e64ee-010f-59f0-673e-fe67ca16be68/0.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-13",
-   "ms": 182160,
-   "url": "https://music.apple.com/tr/album/sa%C4%9F-kal%C4%B1r-i-nsan/6828475467?i=6828475469&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/0c/53/150c53ae-3301-f2fe-2a65-d55a651a89b8/mzaf_10150288777151222680.plus.aac.p.m4a",
-   "trackArtist": "Şanışer",
-   "isNew": true,
-   "intel": {
-    "genre": "rap",
-    "mood": "düşünceli",
-    "energy": 6,
-    "tempo": "mid",
-    "fit": {
-     "rapturkiye": 0.9,
-     "traptr": 0.3,
-     "drilltr": 0.1,
-     "newmusic": 0.9,
-     "nightmode": 0.7,
-     "popturkiye": 0.2
-    },
-    "note": "Şanışer'in edebi lirizmini ve melodik nakaratlarını barındıran duygusal bir rap şarkısı.",
-    "tags": [
-     "lyrical",
-     "melodik",
-     "protest"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "sila::zor sevdiğimden (elektra)": {
-   "title": "Zor Sevdiğimden (Elektra)",
-   "artistId": "sila",
-   "artistName": "Sıla",
-   "album": "Zor Sevdiğimden (Elektra) - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/3c/52/e83c529a-8a77-1c66-8372-b04f2f48fdd7/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-13",
-   "ms": 169130,
-   "url": "https://music.apple.com/tr/album/zor-sevdi%C4%9Fimden-elektra/6821101380?i=6821101862&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/06/06/8b06068e-988b-bc95-a323-49bf91ff7d9d/mzaf_12944066366860090058.plus.aac.p.m4a",
-   "trackArtist": "Sıla & Tolga Şanlı",
-   "isNew": true,
-   "intel": {
-    "genre": "pop",
-    "mood": "romantik",
-    "energy": 5,
-    "tempo": "slow",
-    "fit": {
-     "rapturkiye": 0,
-     "traptr": 0,
-     "drilltr": 0,
-     "newmusic": 0.8,
-     "nightmode": 0.6,
-     "popturkiye": 0.9
-    },
-    "note": "Sıla ve Tolga Şanlı'dan duygusal derinliği yüksek, akustik dokulu bir pop iş birliği.",
-    "tags": [
-     "pop",
-     "akustik",
-     "duygusal"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "weghrumi::ömerhayyam": {
-   "title": "ÖMERHAYYAM",
-   "artistId": "weghrumi",
-   "artistName": "wegh Rumi",
-   "album": "ÖMERHAYYAM - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/7c/ea/b17cea89-2aaf-6a08-ec67-9ce283437c81/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-13",
-   "ms": 138667,
-   "url": "https://music.apple.com/tr/album/%C3%B6merhayyam/6833086836?i=6833086837&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/02/0e/0c020e35-4db3-dbf5-71bd-60d2837cbf5c/mzaf_2129284977356041206.plus.aac.p.m4a",
-   "trackArtist": "Wegh",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "sert",
-    "energy": 8,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.8,
-     "traptr": 0.9,
-     "drilltr": 0.4,
-     "newmusic": 0.9,
-     "nightmode": 0.5,
-     "popturkiye": 0
-    },
-    "note": "Wegh'in agresif tarzını ve felsefi göndermelerini buluşturan sert bir trap parçası.",
-    "tags": [
-     "trap",
-     "sert",
-     "sokak"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "ati242::babyglock": {
-   "title": "Babyglock",
-   "artistId": "ati242",
-   "artistName": "Ati242",
-   "album": "Babyglock - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/e9/ee/2ee9eeeb-e7ba-a9ce-723a-97d4ba9d1a62/711641013914.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-06",
-   "ms": 166000,
-   "url": "https://music.apple.com/tr/album/babyglock/6823645867?i=6823645874&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/15/39/a5153965-71f2-be92-b844-8d5fd499090a/mzaf_5022699986470079342.plus.aac.p.m4a",
-   "trackArtist": "Ati242",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "agressive",
-    "energy": 8,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.8,
-     "traptr": 0.9,
-     "drilltr": 0.3,
-     "newmusic": 0.9,
-     "nightmode": 0.2,
-     "popturkiye": 0.1
-    },
-    "note": "Ati242'nin enerjisi yüksek, vurucu synthler ve sert altyapılı trap çalışması.",
-    "tags": [
-     "trap",
-     "sert",
-     "türkçe rap"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "sehinsah::70lik": {
-   "title": "70'lik",
-   "artistId": "sehinsah",
-   "artistName": "Şehinşah",
-   "album": "70'lik - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/c6/cc/55c6cc75-50c0-f9cc-5c62-6d6c394ecf9e/0.jpg/600x600bb.jpg",
-   "releaseDate": "2026-10-30",
-   "ms": 151484,
-   "url": "https://music.apple.com/tr/album/70lik/6821947549?i=6821947550&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/2a/64/532a64ed-90de-9184-448b-21d59f9d3b0e/mzaf_10072411139812807373.plus.aac.p.m4a",
-   "trackArtist": "Şehinşah",
-   "isNew": true,
-   "intel": {
-    "genre": "rap",
-    "mood": "karanlık, enerjik",
-    "energy": 8,
-    "tempo": "mid",
-    "fit": {
-     "rapturkiye": 0.9,
-     "traptr": 0.6,
-     "drilltr": 0.2,
-     "newmusic": 0.8,
-     "nightmode": 0.5,
-     "popturkiye": 0.1
-    },
-    "note": "Şehinşah'ın özgün vokali ve sert prodüksiyonuyla öne çıkan dinamik Türkçe rap çalışması.",
-    "tags": [
-     "rap",
-     "şehinşah",
-     "hip-hop"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "weghrumi::alo": {
-   "title": "ALO",
-   "artistId": "weghrumi",
-   "artistName": "wegh Rumi",
-   "album": "ALO - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/91/f5/ac91f590-9936-39d7-8fbf-717ed24ed1cd/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-10-30",
-   "ms": 192000,
-   "url": "https://music.apple.com/tr/album/alo/6827193278?i=6827193283&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/75/2c/96752c70-aa1f-1d73-7eeb-e22e50bf750e/mzaf_2418059643948227014.plus.aac.p.m4a",
-   "trackArtist": "Wegh",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "sert, agresif",
-    "energy": 8,
-    "tempo": "mid",
-    "fit": {
-     "rapturkiye": 0.8,
-     "traptr": 0.9,
-     "drilltr": 0.4,
-     "newmusic": 0.8,
-     "nightmode": 0.4,
-     "popturkiye": 0.1
-    },
-    "note": "Wegh'in kendine has üslubuyla harmanlanan tempolu ve modern trap tınlaması.",
-    "tags": [
-     "trap",
-     "wegh",
-     "sert"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "sila::uşak makamı (elektra)": {
-   "title": "Uşak Makamı (Elektra)",
-   "artistId": "sila",
-   "artistName": "Sıla",
-   "album": "Uşak Makamı (Elektra) - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/75/d7/9775d7e6-2738-8a9c-5d5d-cbc6c8728c6b/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-10-30",
-   "ms": 238034,
-   "url": "https://music.apple.com/tr/album/u%C5%9Fak-makam%C4%B1-elektra/6821101625?i=6821101629&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/f8/b9/b9f8b98f-4b53-81d1-12e4-a4ac939a2790/mzaf_8897371133357917895.plus.aac.p.m4a",
-   "trackArtist": "Sıla & Tolga Şanlı",
-   "isNew": true,
-   "intel": {
-    "genre": "other",
-    "mood": "sakin, melankolik",
-    "energy": 4,
-    "tempo": "slow",
-    "fit": {
-     "rapturkiye": 0,
-     "traptr": 0,
-     "drilltr": 0,
-     "newmusic": 0.7,
-     "nightmode": 0.7,
-     "popturkiye": 0.4
-    },
-    "note": "Sıla ve Tolga Şanlı'dan makam unsurları barındıran dingin ve enstrümantal ağırlıklı eser.",
-    "tags": [
-     "akustik",
-     "sıla",
-     "etnik"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "hidra::fırma": {
-   "title": "FIRMA",
-   "artistId": "hidra",
-   "artistName": "Hidra",
-   "album": "FIRMA - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/70/84/1a7084b8-ae7c-617b-0349-c1defc39c8b5/52724.jpg/600x600bb.jpg",
-   "releaseDate": "2026-10-29",
-   "ms": 158351,
-   "url": "https://music.apple.com/tr/album/firma/6827603293?i=6827603295&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/7c/2e/497c2e90-69ff-7a5b-f96f-738f900f6754/mzaf_1657670749555327369.plus.aac.p.m4a",
-   "trackArtist": "Hidra",
-   "isNew": true,
-   "intel": {
-    "genre": "rap",
-    "mood": "sert",
-    "energy": 8,
-    "tempo": "mid",
-    "fit": {
-     "rapturkiye": 0.9,
-     "traptr": 0.7,
-     "drilltr": 0.2,
-     "newmusic": 0.8,
-     "nightmode": 0.3,
-     "popturkiye": 0.1
-    },
-    "note": "Sert ritimleri ve vurucu sözleriyle öne çıkan yüksek enerjili bir Türkçe rap parçası.",
-    "tags": [
-     "rap",
-     "sert",
-     "hiphop"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "cakal::yara izi": {
-   "title": "Yara İzi",
-   "artistId": "cakal",
-   "artistName": "Cakal",
-   "album": "Yara İzi - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/de/75/00de75c1-f132-f991-3da8-4e2f26081313/711641090311.jpg/600x600bb.jpg",
-   "releaseDate": "2026-10-29",
-   "ms": 164824,
-   "url": "https://music.apple.com/tr/album/yara-i-zi/6825362099?i=6825362412&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/7e/b3/137eb365-3172-ab84-9dde-cd5fb8ed2a39/mzaf_14920250883208867611.plus.aac.p.m4a",
-   "trackArtist": "Cakal & Zeynep Bastık",
-   "isNew": true,
-   "intel": {
-    "genre": "pop",
-    "mood": "melankolik",
-    "energy": 5,
-    "tempo": "mid",
-    "fit": {
-     "rapturkiye": 0.4,
-     "traptr": 0.4,
-     "drilltr": 0.1,
-     "newmusic": 0.9,
-     "nightmode": 0.7,
-     "popturkiye": 0.8
-    },
-    "note": "Pop ve trap tınılarını buluşturan duygusal ve akılda kalıcı bir düet parçası.",
-    "tags": [
-     "pop",
-     "duet",
-     "melankolik"
     ],
     "model": "gemini-3.5-flash",
     "v": 1

@@ -386,8 +386,8 @@
    "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/16/a4/f316a48e-63af-09c9-8c03-1d7a3c2bdbb1/mzaf_12273773828136180488.plus.aac.p.m4a"
   },
   "DAYANAMAM": {
-   "a": "https://music.apple.com/tr/album/dayanamam/1796829947?i=1796830176&uo=4",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/0b/75/d50b75ea-8eb4-d776-c912-ef8aa9e0e313/mzaf_16366518260854421776.plus.aac.p.m4a"
+   "a": "https://music.apple.com/tr/album/dayanamam/1789793717?i=1789794379&uo=4",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/e7/25/06e72533-909f-be53-a127-0881f25e4ab0/mzaf_15739491827401740206.plus.aac.p.m4a"
   },
   "Felaket": {
    "a": "https://music.apple.com/tr/album/felaket/1450234047?i=1450234048&uo=4",
@@ -740,8 +740,8 @@
  },
  "melekmosso": {
   "Gidenlerden (Mustafa Sandal Saygı 1)": {
-   "a": "https://music.apple.com/tr/album/gidenlerden-mustafa-sandal-sayg%C4%B1-1/6770498841?i=6770498849&uo=4",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/1d/23/cd1d23d5-bcf9-6a33-a461-717c9e2eac77/mzaf_10434998475645797416.plus.aac.p.m4a"
+   "a": "https://music.apple.com/tr/album/gidenlerden-mustafa-sandal-sayg%C4%B1-1/6784326719?i=6784327630&uo=4",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/85/2f/f2852fcf-3fc7-0a6c-5655-3a59d3365b9b/mzaf_16715383976049607483.plus.aac.p.m4a"
   },
   "Hayatım Kaymış": {
    "a": "https://music.apple.com/tr/album/hayat%C4%B1m-kaym%C4%B1%C5%9F/1645141465?i=1645141474&uo=4",
@@ -1494,8 +1494,8 @@
    "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/4c/99/014c9982-727f-6c0c-efcd-e4871d1f7a9a/mzaf_11333179872407507627.plus.aac.p.m4a"
   },
   "PEAK POINT": {
-   "a": "https://music.apple.com/tr/album/peak-point/1783101040?i=1783101046&uo=4",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/20/08/8f2008fa-5b24-a4d8-39da-429696ead890/mzaf_7584967953912066010.plus.aac.p.m4a"
+   "a": "https://music.apple.com/tr/album/peak-point/6770957063?i=6770957064&uo=4",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/e8/cf/8ae8cf45-4688-a1d6-090a-84b46f293b6e/mzaf_8035616663694495950.plus.aac.p.m4a"
   },
   "BANA NE": {
    "a": "https://music.apple.com/tr/album/bana-ne/1779771987?i=1779771993&uo=4",
@@ -1586,8 +1586,8 @@
    "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/7f/e5/377fe5fc-0fb7-53ad-fce4-d4dc3125f1c2/mzaf_13406839827750696434.plus.aac.p.m4a"
   },
   "Yeşil": {
-   "a": "https://music.apple.com/tr/album/ye%C5%9Fil/1744594808?i=1744594971&uo=4",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/46/79/3646797d-7892-36c8-6ac4-b086f5dd77bf/mzaf_12964673407421901182.plus.aac.p.m4a"
+   "a": "https://music.apple.com/tr/album/ye%C5%9Fil/6772948706?i=6772948707&uo=4",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/93/8c/5d938cd8-1f57-d6d4-dc19-10fb9d929134/mzaf_7091201526101791249.plus.aac.p.m4a"
   },
   "Simülasyon (feat. Şehinşah)": {
    "a": "https://music.apple.com/tr/album/sim%C3%BClasyon-feat-%C5%9Fehin%C5%9Fah/1547908630?i=1547908631&uo=4",
