@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-12-18  ·  19 kayıt (19 tanesi depoda yok)
+   Tarih   : 2026-12-19  ·  20 kayıt (20 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,11 +31,11 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-12-18",
+  "asof": "2026-12-19",
   "window": 30,
   "source": "itunes-lookup-tr",
-  "count": 19,
-  "newCount": 19,
+  "count": 20,
+  "newCount": 20,
   "artistIds": {
    "sehinsah": 736313630,
    "weghrumi": 1564584641,
@@ -75,9 +75,23 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-12-18T00:23:09.139Z"
+  "generated": "2026-12-19T00:15:22.950Z"
  },
  "releases": {
+  "motive::kimin umrunda ?": {
+   "title": "Kimin Umrunda ?",
+   "artistId": "motive",
+   "artistName": "Motive",
+   "album": "Kimin Umrunda ? - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/ec/17/c0ec1775-fb3d-7928-8ac8-f6fef5076b8d/0.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-18",
+   "ms": 188444,
+   "url": "https://music.apple.com/tr/album/kimin-umrunda/6846167673?i=6846167674&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/87/19/fc8719a1-dc57-da92-422f-d99ab78b6fa7/mzaf_3635189316716316561.plus.aac.p.m4a",
+   "trackArtist": "Motive",
+   "isNew": true,
+   "intel": null
+  },
   "contra::ulan bana mı diyor?": {
    "title": "Ulan bana mı diyor?",
    "artistId": "contra",
@@ -192,7 +206,7 @@
    "releaseDate": "2026-12-11",
    "ms": 165017,
    "url": "https://music.apple.com/tr/album/can%C4%B1m-anam/6839239589?i=6839239590&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/d0/f5/b1d0f5f5-a2b2-3413-74ba-719b2d8d4fcb/mzaf_12595964045890735870.plus.aac.p.m4a",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/71/e0/7671e032-0c44-e6be-73e0-ffbf41b90c66/mzaf_11246736038895075004.plus.aac.p.m4a",
    "trackArtist": "Şehinşah",
    "isNew": true,
    "intel": {
