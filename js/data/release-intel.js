@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-12-19  ·  20 kayıt (20 tanesi depoda yok)
+   Tarih   : 2026-12-20  ·  19 kayıt (19 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,11 +31,11 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-12-19",
+  "asof": "2026-12-20",
   "window": 30,
   "source": "itunes-lookup-tr",
-  "count": 20,
-  "newCount": 20,
+  "count": 19,
+  "newCount": 19,
   "artistIds": {
    "sehinsah": 736313630,
    "weghrumi": 1564584641,
@@ -75,7 +75,7 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-12-19T00:15:22.950Z"
+  "generated": "2026-12-19T23:49:13.527Z"
  },
  "releases": {
   "motive::kimin umrunda ?": {
@@ -90,7 +90,28 @@
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/87/19/fc8719a1-dc57-da92-422f-d99ab78b6fa7/mzaf_3635189316716316561.plus.aac.p.m4a",
    "trackArtist": "Motive",
    "isNew": true,
-   "intel": null
+   "intel": {
+    "genre": "trap",
+    "mood": "karanlık, iddialı",
+    "energy": 8,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.9,
+     "traptr": 0.9,
+     "drilltr": 0.3,
+     "newmusic": 0.8,
+     "nightmode": 0.6,
+     "popturkiye": 0.1
+    },
+    "note": "Motive'nin vurucu trap beat'leri ve sert rhyme'larıyla öne çıkan dinamik parçası.",
+    "tags": [
+     "trap",
+     "hip-hop",
+     "motive"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
   },
   "contra::ulan bana mı diyor?": {
    "title": "Ulan bana mı diyor?",
@@ -524,7 +545,28 @@
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/3e/34/ab3e34d7-b7ba-4148-5c2e-6dc753c16014/mzaf_16708739908366675032.plus.aac.p.m4a",
    "trackArtist": "Lvbel C5 & AKDO",
    "isNew": true,
-   "intel": null
+   "intel": {
+    "genre": "trap",
+    "mood": "hareketli, eğlenceli",
+    "energy": 9,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.8,
+     "traptr": 0.9,
+     "drilltr": 0.2,
+     "newmusic": 0.85,
+     "nightmode": 0.2,
+     "popturkiye": 0.4
+    },
+    "note": "AKDO prodüksiyonlu yüksek enerjili club ve kulüp odaklı eğlenceli trap ritimleri.",
+    "tags": [
+     "lvbel c5",
+     "akdo",
+     "club trap"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
   },
   "sila::makaslı film (elektra)": {
    "title": "Makaslı Film (Elektra)",
@@ -538,7 +580,28 @@
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/ff/b8/54ffb892-c91b-ea3e-4c6b-335a5691a344/mzaf_11653312509461044663.plus.aac.p.m4a",
    "trackArtist": "Sıla & Tolga Şanlı",
    "isNew": true,
-   "intel": null
+   "intel": {
+    "genre": "pop",
+    "mood": "melankolik, duygusal",
+    "energy": 4,
+    "tempo": "slow",
+    "fit": {
+     "rapturkiye": 0,
+     "traptr": 0,
+     "drilltr": 0,
+     "newmusic": 0.75,
+     "nightmode": 0.8,
+     "popturkiye": 0.9
+    },
+    "note": "Sıla'nın güçlü vokaline eşlik eden akustik ağırlıklı, derin ve duygusal bir pop eseri.",
+    "tags": [
+     "sıla",
+     "akustik pop",
+     "melankoli"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
   },
   "lvbelc5::saldır saldır": {
    "title": "SALDIR SALDIR",
@@ -552,7 +615,28 @@
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/ab/ac/9cabacd5-d993-7a0e-d636-f130b668fbdc/mzaf_8127212374914544265.plus.aac.p.m4a",
    "trackArtist": "Lvbel C5, AKDO & İsmail YK",
    "isNew": true,
-   "intel": null
+   "intel": {
+    "genre": "trap",
+    "mood": "coşkulu, yüksek enerji",
+    "energy": 10,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.8,
+     "traptr": 0.85,
+     "drilltr": 0.2,
+     "newmusic": 0.9,
+     "nightmode": 0.1,
+     "popturkiye": 0.7
+    },
+    "note": "İsmail YK dokunuşuyla pop-trap füzyonu oluşturan son derece hareketli bir parti parçası.",
+    "tags": [
+     "lvbel c5",
+     "ismail yk",
+     "party trap"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
   },
   "lvbelc5::spotıfy yemeğı̇": {
    "title": "SPOTIFY YEMEĞİ",
@@ -566,7 +650,28 @@
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/2a/5c/1e2a5c54-2774-6739-3ad8-c317805f233e/mzaf_8286271605667092833.plus.aac.p.m4a",
    "trackArtist": "Lvbel C5 & AKDO",
    "isNew": true,
-   "intel": null
+   "intel": {
+    "genre": "trap",
+    "mood": "tempolu, mizahi",
+    "energy": 8,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.9,
+     "drilltr": 0.3,
+     "newmusic": 0.85,
+     "nightmode": 0.2,
+     "popturkiye": 0.3
+    },
+    "note": "Lvbel C5 ve AKDO'dan dinamik altyapılı, akılda kalıcı nakaratlı güncel trap örneği.",
+    "tags": [
+     "lvbel c5",
+     "akdo",
+     "trap"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
   },
   "sehinsah::cennetten gelen": {
    "title": "CENNETTEN GELEN",
@@ -633,41 +738,6 @@
      "trap",
      "sokak",
      "uzi"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "khontkar::ı̇çerı̇ye": {
-   "title": "İÇERİYE",
-   "artistId": "khontkar",
-   "artistName": "Khontkar",
-   "album": "İÇERİYE - Single",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/be/e9/c1bee9a4-7396-d0f8-8dbe-04d4c9421d7e/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-19",
-   "ms": 144000,
-   "url": "https://music.apple.com/tr/album/i-c-eri-ye/6835560601?i=6835560605&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/b0/19/47b019a1-1120-d1be-fa3b-47b5a8008824/mzaf_6809741498264706122.plus.aac.p.m4a",
-   "trackArtist": "Khontkar, Tuby & Yung Ouzo",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "sert",
-    "energy": 8,
-    "tempo": "mid",
-    "fit": {
-     "rapturkiye": 0.9,
-     "traptr": 0.95,
-     "drilltr": 0.3,
-     "newmusic": 0.8,
-     "nightmode": 0.4,
-     "popturkiye": 0.1
-    },
-    "note": "Khontkar, Tuby ve Yung Ouzo'dan karanlık ve yüksek enerjili bir trap çalışması.",
-    "tags": [
-     "trap",
-     "sert",
-     "hiphop"
     ],
     "model": "gemini-3.5-flash",
     "v": 1
