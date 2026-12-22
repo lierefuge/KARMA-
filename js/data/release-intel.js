@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-12-21  ·  17 kayıt (17 tanesi depoda yok)
+   Tarih   : 2026-12-22  ·  18 kayıt (18 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,11 +31,11 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "window": 30,
   "source": "itunes-lookup-tr",
-  "count": 17,
-  "newCount": 17,
+  "count": 18,
+  "newCount": 18,
   "artistIds": {
    "sehinsah": 736313630,
    "weghrumi": 1564584641,
@@ -75,7 +75,7 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-12-21T00:20:12.409Z"
+  "generated": "2026-12-22T02:37:49.512Z"
  },
  "releases": {
   "motive::kimin umrunda ?": {
@@ -107,6 +107,41 @@
     "tags": [
      "trap",
      "hip-hop",
+     "motive"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "motive::kimin umrunda?": {
+   "title": "Kimin Umrunda?",
+   "artistId": "motive",
+   "artistName": "Motive",
+   "album": "Kimin Umrunda? - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/ec/17/c0ec1775-fb3d-7928-8ac8-f6fef5076b8d/0.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-18",
+   "ms": 188444,
+   "url": "https://music.apple.com/tr/album/kimin-umrunda/6846167673?i=6846167674&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/87/19/fc8719a1-dc57-da92-422f-d99ab78b6fa7/mzaf_3635189316716316561.plus.aac.p.m4a",
+   "trackArtist": "Motive",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "karanlık",
+    "energy": 8,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.9,
+     "traptr": 0.85,
+     "drilltr": 0.3,
+     "newmusic": 0.9,
+     "nightmode": 0.6,
+     "popturkiye": 0.1
+    },
+    "note": "Motive'nin dinamik ve sert trap altyapısıyla öne çıkan enerjik parçası.",
+    "tags": [
+     "rap",
+     "trap",
      "motive"
     ],
     "model": "gemini-3.5-flash",
