@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-12-22  ·  18 kayıt (18 tanesi depoda yok)
+   Tarih   : 2026-12-23  ·  18 kayıt (18 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,7 +31,7 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-12-22",
+  "asof": "2026-12-23",
   "window": 30,
   "source": "itunes-lookup-tr",
   "count": 18,
@@ -75,7 +75,7 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-12-22T02:37:49.512Z"
+  "generated": "2026-12-23T01:13:24.691Z"
  },
  "releases": {
   "motive::kimin umrunda ?": {
@@ -192,7 +192,7 @@
    "releaseDate": "2026-12-15",
    "ms": 109056,
    "url": "https://music.apple.com/tr/album/big-boy-flex-sengun/6843041059?i=6843041435&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/61/df/a861dfd2-b5ff-1a7c-d938-87007debd9bf/mzaf_18326787475546088021.plus.aac.p.m4a",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/21/a3/bd21a385-aa51-13f1-fed7-952f3c7c5e12/mzaf_17945004149105521920.plus.aac.p.m4a",
    "trackArtist": "Khontkar",
    "isNew": true,
    "intel": {
