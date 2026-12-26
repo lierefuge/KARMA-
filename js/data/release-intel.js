@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-12-23  ·  18 kayıt (18 tanesi depoda yok)
+   Tarih   : 2026-12-26  ·  25 kayıt (25 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,11 +31,11 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-12-23",
+  "asof": "2026-12-26",
   "window": 30,
   "source": "itunes-lookup-tr",
-  "count": 18,
-  "newCount": 18,
+  "count": 25,
+  "newCount": 25,
   "artistIds": {
    "sehinsah": 736313630,
    "weghrumi": 1564584641,
@@ -75,9 +75,254 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-12-23T01:13:24.691Z"
+  "generated": "2026-12-26T01:01:55.716Z"
  },
  "releases": {
+  "mavi::kıyamet": {
+   "title": "KIYAMET",
+   "artistId": "mavi",
+   "artistName": "Mavi",
+   "album": "ØMEN",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/bf/3c/1bbf3c1c-888b-909b-e054-2cdb7ff600a9/711641611042.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-25",
+   "ms": 153429,
+   "url": "https://music.apple.com/tr/album/kiyamet/6851209244?i=6851209260&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/c3/1d/63c31dcc-84e3-3eee-5103-984523052287/mzaf_5547085565197767218.plus.aac.p.m4a",
+   "trackArtist": "Mavi",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "dark",
+    "energy": 10,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.8,
+     "drilltr": 0.2,
+     "newmusic": 0.9,
+     "nightmode": 0.7,
+     "popturkiye": 0.1
+    },
+    "note": "Karanlik ve kasvetli altyapisiyla dikkat ceken melankolik bir trap parcasi.",
+    "tags": [
+     "trap",
+     "melankolik",
+     "karanlik"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "mavi::manson": {
+   "title": "MANSON",
+   "artistId": "mavi",
+   "artistName": "Mavi",
+   "album": "ØMEN",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/bf/3c/1bbf3c1c-888b-909b-e054-2cdb7ff600a9/711641611042.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-25",
+   "ms": 125373,
+   "url": "https://music.apple.com/tr/album/manson/6851209244?i=6851209250&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/cd/b9/25cdb978-99c2-4274-c412-d573866e1e24/mzaf_14699546427792809245.plus.aac.p.m4a",
+   "trackArtist": "Mavi",
+   "isNew": true,
+   "intel": {
+    "genre": "rap",
+    "mood": "aggressive",
+    "energy": 10,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.9,
+     "traptr": 0.85,
+     "drilltr": 0.4,
+     "newmusic": 0.9,
+     "nightmode": 0.3,
+     "popturkiye": 0.1
+    },
+    "note": "Manson göndermeleriyle dolu, sert ve agresif bir rap parçası.",
+    "tags": [
+     "sert rap",
+     "agresif",
+     "trap"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "mavi::omen": {
+   "title": "OMEN",
+   "artistId": "mavi",
+   "artistName": "Mavi",
+   "album": "ØMEN",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/bf/3c/1bbf3c1c-888b-909b-e054-2cdb7ff600a9/711641611042.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-25",
+   "ms": 119184,
+   "url": "https://music.apple.com/tr/album/omen/6851209244?i=6851209257&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/ec/d8/e6ecd864-d39a-d3f7-98cf-fec8d158b206/mzaf_10477237295832325277.plus.aac.p.m4a",
+   "trackArtist": "Mavi",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "dark",
+    "energy": 10,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.75,
+     "drilltr": 0.2,
+     "newmusic": 0.9,
+     "nightmode": 0.8,
+     "popturkiye": 0.1
+    },
+    "note": "Albümün konseptini yansıtan gizemli ve tempolu bir açılış tonu.",
+    "tags": [
+     "karanlik",
+     "trap",
+     "hiphop"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "mavi::rockstar": {
+   "title": "ROCKSTAR",
+   "artistId": "mavi",
+   "artistName": "Mavi",
+   "album": "ØMEN",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/bf/3c/1bbf3c1c-888b-909b-e054-2cdb7ff600a9/711641611042.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-25",
+   "ms": 101726,
+   "url": "https://music.apple.com/tr/album/rockstar/6851209244?i=6851209265&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/6b/94/8b6b9434-0676-f6b2-11ab-e1a72a57b7eb/mzaf_4599470043729616431.plus.aac.p.m4a",
+   "trackArtist": "Mavi",
+   "isNew": true,
+   "intel": {
+    "genre": "rap",
+    "mood": "energetic",
+    "energy": 10,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.9,
+     "traptr": 0.85,
+     "drilltr": 0.3,
+     "newmusic": 0.9,
+     "nightmode": 0.3,
+     "popturkiye": 0.2
+    },
+    "note": "Yüksek enerjili vuruşlar ve iddialı sözlerle harmanlanmış dinamik yapı.",
+    "tags": [
+     "enerjik",
+     "rockstar",
+     "trap"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "mavi::tepecıksoundmafıa": {
+   "title": "TEPECIKSOUNDMAFIA",
+   "artistId": "mavi",
+   "artistName": "Mavi",
+   "album": "ØMEN",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/bf/3c/1bbf3c1c-888b-909b-e054-2cdb7ff600a9/711641611042.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-25",
+   "ms": 134667,
+   "url": "https://music.apple.com/tr/album/tepeciksoundmafia/6851209244?i=6851209252&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/2d/3b/592d3ba8-afa7-e3b2-592b-2d10262b7953/mzaf_7655145071126975743.plus.aac.p.m4a",
+   "trackArtist": "Mavi & OsmanCello",
+   "isNew": true,
+   "intel": {
+    "genre": "rap",
+    "mood": "hyped",
+    "energy": 10,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.8,
+     "drilltr": 0.3,
+     "newmusic": 0.85,
+     "nightmode": 0.2,
+     "popturkiye": 0.1
+    },
+    "note": "Çello dokunuşları ve sokak kültürünü birleştiren özgün bir iş birliği.",
+    "tags": [
+     "sokak",
+     "etnik",
+     "rap"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "patron::ti amo": {
+   "title": "Ti Amo",
+   "artistId": "patron",
+   "artistName": "Patron",
+   "album": "Ti Amo - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/4c/37/504c372d-53cc-6de3-7ac2-6b51dbb43d65/711641397267.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-25",
+   "ms": 150234,
+   "url": "https://music.apple.com/tr/album/ti-amo/6839963659?i=6839963661&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/2b/16/aa2b1661-3cec-b033-b725-b315e604fe9f/mzaf_15315428537448814180.plus.aac.p.m4a",
+   "trackArtist": "Patron",
+   "isNew": true,
+   "intel": {
+    "genre": "rap",
+    "mood": "chill",
+    "energy": 10,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.5,
+     "drilltr": 0.1,
+     "newmusic": 0.9,
+     "nightmode": 0.75,
+     "popturkiye": 0.3
+    },
+    "note": "Patron'un romantik ve ritmik ögeleri ön plana çıkardığı akıcı şarkı.",
+    "tags": [
+     "melodik rap",
+     "romantik",
+     "hiphop"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
+  "mavi::yenıcerı": {
+   "title": "YENICERI",
+   "artistId": "mavi",
+   "artistName": "Mavi",
+   "album": "ØMEN",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/bf/3c/1bbf3c1c-888b-909b-e054-2cdb7ff600a9/711641611042.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-25",
+   "ms": 167172,
+   "url": "https://music.apple.com/tr/album/yeniceri/6851209244?i=6851209247&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/d5/d2/91d5d282-1955-0330-ea84-f1ce975988ee/mzaf_11496629017305384529.plus.aac.p.m4a",
+   "trackArtist": "Mavi",
+   "isNew": true,
+   "intel": {
+    "genre": "trap",
+    "mood": "karanlık ve agresif",
+    "energy": 7,
+    "tempo": "mid",
+    "fit": {
+     "rapturkiye": 0.8,
+     "traptr": 0.8,
+     "drilltr": 0.3,
+     "newmusic": 0.6,
+     "nightmode": 0.5,
+     "popturkiye": 0.1
+    },
+    "note": "Sert trap altyapıları ve karanlık atmosferiyle öne çıkan hip-hop parçası.",
+    "tags": [
+     "trap",
+     "hip-hop",
+     "karanlık"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
+  },
   "motive::kimin umrunda ?": {
    "title": "Kimin Umrunda ?",
    "artistId": "motive",
