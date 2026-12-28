@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-12-26  ·  25 kayıt (25 tanesi depoda yok)
+   Tarih   : 2026-12-28  ·  18 kayıt (18 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,11 +31,11 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-12-26",
+  "asof": "2026-12-28",
   "window": 30,
   "source": "itunes-lookup-tr",
-  "count": 25,
-  "newCount": 25,
+  "count": 18,
+  "newCount": 18,
   "artistIds": {
    "sehinsah": 736313630,
    "weghrumi": 1564584641,
@@ -75,7 +75,7 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-12-26T01:01:55.716Z"
+  "generated": "2026-12-28T00:52:33.835Z"
  },
  "releases": {
   "mavi::kıyamet": {
@@ -703,251 +703,6 @@
      "pop",
      "senfonik",
      "düet"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "lvbelc5::askımı supurduler": {
-   "title": "ASKIMI SUPURDULER",
-   "artistId": "lvbelc5",
-   "artistName": "Lvbel C5",
-   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-27",
-   "ms": 115500,
-   "url": "https://music.apple.com/tr/album/askimi-supurduler/6839169118?i=6839169226&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/44/3b/c4443b7b-b3a4-a358-7f23-4c5963e438ba/mzaf_8547106759515468002.plus.aac.p.m4a",
-   "trackArtist": "Lvbel C5 & AKDO",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "energetic",
-    "energy": 9,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.9,
-     "traptr": 0.95,
-     "drilltr": 0.3,
-     "newmusic": 0.8,
-     "nightmode": 0.2,
-     "popturkiye": 0.2
-    },
-    "note": "Lvbel C5 ve AKDO'dan kulüp atmosferine uygun, hareketli ve sert beat'lere sahip bir trap p",
-    "tags": [
-     "trap",
-     "türkçe trap",
-     "enerjik"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "lvbelc5::ayşe fatma": {
-   "title": "AYŞE FATMA",
-   "artistId": "lvbelc5",
-   "artistName": "Lvbel C5",
-   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-27",
-   "ms": 97431,
-   "url": "https://music.apple.com/tr/album/ays-e-fatma/6839169118?i=6839169444&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/06/d7/db06d702-4d9a-bfcf-9682-6b908c64599c/mzaf_12037563429899065206.plus.aac.p.m4a",
-   "trackArtist": "Lvbel C5 & AKDO",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "playful",
-    "energy": 8,
-    "tempo": "mid",
-    "fit": {
-     "rapturkiye": 0.85,
-     "traptr": 0.9,
-     "drilltr": 0.2,
-     "newmusic": 0.8,
-     "nightmode": 0.2,
-     "popturkiye": 0.3
-    },
-    "note": "Akılda kalıcı nakaratı ve bass ağırlıklı prodüksiyonuyla öne çıkan eğlenceli bir trap çalı",
-    "tags": [
-     "trap",
-     "eğlenceli",
-     "bass"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "lvbelc5::bı̇znıs mı̇znıs": {
-   "title": "BİZNIS MİZNIS",
-   "artistId": "lvbelc5",
-   "artistName": "Lvbel C5",
-   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-27",
-   "ms": 106466,
-   "url": "https://music.apple.com/tr/album/bi-znis-mi-znis/6839169118?i=6839169122&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/0c/5b/0e0c5bb6-5d59-1435-cdf2-483df391d2e6/mzaf_4469146491607456851.plus.aac.p.m4a",
-   "trackArtist": "Lvbel C5, AKDO & Artz",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "confident",
-    "energy": 9,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.9,
-     "traptr": 0.95,
-     "drilltr": 0.4,
-     "newmusic": 0.8,
-     "nightmode": 0.2,
-     "popturkiye": 0.1
-    },
-    "note": "Artz, AKDO ve Lvbel C5 ortaklığından çıkan, yüksek tempolu ve iddialı bir trap marşı.",
-    "tags": [
-     "trap",
-     "hip-hop",
-     "yüksek tempo"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "lvbelc5::dı̇sko partı̇zane": {
-   "title": "DİSKO PARTİZANE",
-   "artistId": "lvbelc5",
-   "artistName": "Lvbel C5",
-   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-27",
-   "ms": 110715,
-   "url": "https://music.apple.com/tr/album/di-sko-parti-zane/6839169118?i=6839169218&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/3e/34/ab3e34d7-b7ba-4148-5c2e-6dc753c16014/mzaf_16708739908366675032.plus.aac.p.m4a",
-   "trackArtist": "Lvbel C5 & AKDO",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "hareketli, eğlenceli",
-    "energy": 9,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.8,
-     "traptr": 0.9,
-     "drilltr": 0.2,
-     "newmusic": 0.85,
-     "nightmode": 0.2,
-     "popturkiye": 0.4
-    },
-    "note": "AKDO prodüksiyonlu yüksek enerjili club ve kulüp odaklı eğlenceli trap ritimleri.",
-    "tags": [
-     "lvbel c5",
-     "akdo",
-     "club trap"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "sila::makaslı film (elektra)": {
-   "title": "Makaslı Film (Elektra)",
-   "artistId": "sila",
-   "artistName": "Sıla",
-   "album": "Elektra",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/5c/f9/685cf9c6-3923-db7f-8a2e-ffcf5dab5e0a/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-27",
-   "ms": 215317,
-   "url": "https://music.apple.com/tr/album/makasl%C4%B1-film-elektra/6832953276?i=6832953502&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/ff/b8/54ffb892-c91b-ea3e-4c6b-335a5691a344/mzaf_11653312509461044663.plus.aac.p.m4a",
-   "trackArtist": "Sıla & Tolga Şanlı",
-   "isNew": true,
-   "intel": {
-    "genre": "pop",
-    "mood": "melankolik, duygusal",
-    "energy": 4,
-    "tempo": "slow",
-    "fit": {
-     "rapturkiye": 0,
-     "traptr": 0,
-     "drilltr": 0,
-     "newmusic": 0.75,
-     "nightmode": 0.8,
-     "popturkiye": 0.9
-    },
-    "note": "Sıla'nın güçlü vokaline eşlik eden akustik ağırlıklı, derin ve duygusal bir pop eseri.",
-    "tags": [
-     "sıla",
-     "akustik pop",
-     "melankoli"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "lvbelc5::saldır saldır": {
-   "title": "SALDIR SALDIR",
-   "artistId": "lvbelc5",
-   "artistName": "Lvbel C5",
-   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-27",
-   "ms": 154024,
-   "url": "https://music.apple.com/tr/album/saldir-saldir/6839169118?i=6839169134&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/ab/ac/9cabacd5-d993-7a0e-d636-f130b668fbdc/mzaf_8127212374914544265.plus.aac.p.m4a",
-   "trackArtist": "Lvbel C5, AKDO & İsmail YK",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "coşkulu, yüksek enerji",
-    "energy": 10,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.8,
-     "traptr": 0.85,
-     "drilltr": 0.2,
-     "newmusic": 0.9,
-     "nightmode": 0.1,
-     "popturkiye": 0.7
-    },
-    "note": "İsmail YK dokunuşuyla pop-trap füzyonu oluşturan son derece hareketli bir parti parçası.",
-    "tags": [
-     "lvbel c5",
-     "ismail yk",
-     "party trap"
-    ],
-    "model": "gemini-3.5-flash",
-    "v": 1
-   }
-  },
-  "lvbelc5::spotıfy yemeğı̇": {
-   "title": "SPOTIFY YEMEĞİ",
-   "artistId": "lvbelc5",
-   "artistName": "Lvbel C5",
-   "album": "HER ŞEYE RAĞMEN GÜLÜMSE",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.jpg",
-   "releaseDate": "2026-11-27",
-   "ms": 126583,
-   "url": "https://music.apple.com/tr/album/spotify-yemeg-i/6839169118?i=6839169212&uo=4",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/2a/5c/1e2a5c54-2774-6739-3ad8-c317805f233e/mzaf_8286271605667092833.plus.aac.p.m4a",
-   "trackArtist": "Lvbel C5 & AKDO",
-   "isNew": true,
-   "intel": {
-    "genre": "trap",
-    "mood": "tempolu, mizahi",
-    "energy": 8,
-    "tempo": "fast",
-    "fit": {
-     "rapturkiye": 0.85,
-     "traptr": 0.9,
-     "drilltr": 0.3,
-     "newmusic": 0.85,
-     "nightmode": 0.2,
-     "popturkiye": 0.3
-    },
-    "note": "Lvbel C5 ve AKDO'dan dinamik altyapılı, akılda kalıcı nakaratlı güncel trap örneği.",
-    "tags": [
-     "lvbel c5",
-     "akdo",
-     "trap"
     ],
     "model": "gemini-3.5-flash",
     "v": 1
