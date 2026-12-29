@@ -4,7 +4,7 @@
 
    Üretici : node tools/fetch-new-releases.js
    Kaynak  : iTunes Lookup API (country=TR) — albüm → parça
-   Tarih   : 2026-12-28  ·  18 kayıt (18 tanesi depoda yok)
+   Tarih   : 2026-12-29  ·  19 kayıt (19 tanesi depoda yok)
 
    ŞEMA (kayıt başına)
    -------------------
@@ -31,11 +31,11 @@
   "use strict";
   K.RELEASE_INTEL = {
  "meta": {
-  "asof": "2026-12-28",
+  "asof": "2026-12-29",
   "window": 30,
   "source": "itunes-lookup-tr",
-  "count": 18,
-  "newCount": 18,
+  "count": 19,
+  "newCount": 19,
   "artistIds": {
    "sehinsah": 736313630,
    "weghrumi": 1564584641,
@@ -75,9 +75,23 @@
    "deryaulug": 1118978883,
    "liashine": 1486825049
   },
-  "generated": "2026-12-28T00:52:33.835Z"
+  "generated": "2026-12-29T03:34:45.881Z"
  },
  "releases": {
+  "patron::dont fence me ın": {
+   "title": "Don't Fence Me In",
+   "artistId": "patron",
+   "artistName": "Patron",
+   "album": "Don't Fence Me In - Single",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/61/c0/7a61c02c-052c-7c42-cd98-769777636448/717400174117_cover.jpg/600x600bb.jpg",
+   "releaseDate": "2026-12-25",
+   "ms": 207543,
+   "url": "https://music.apple.com/tr/album/dont-fence-me-in/6853163100?i=6853163102&uo=4",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/fe/fd/94fefdf3-9210-9d93-5bff-ca451b3ab1c9/mzaf_9783900739063678833.plus.aac.p.m4a",
+   "trackArtist": "Patron",
+   "isNew": true,
+   "intel": null
+  },
   "mavi::kıyamet": {
    "title": "KIYAMET",
    "artistId": "mavi",
