@@ -90,7 +90,28 @@
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/fe/fd/94fefdf3-9210-9d93-5bff-ca451b3ab1c9/mzaf_9783900739063678833.plus.aac.p.m4a",
    "trackArtist": "Patron",
    "isNew": true,
-   "intel": null
+   "intel": {
+    "genre": "rap",
+    "mood": "energetic",
+    "energy": 7,
+    "tempo": "fast",
+    "fit": {
+     "rapturkiye": 0.85,
+     "traptr": 0.7,
+     "drilltr": 0.2,
+     "newmusic": 0.9,
+     "nightmode": 0.3,
+     "popturkiye": 0.1
+    },
+    "note": "Patron'un ritmik vuruşlar ve kendinden emin vokaller içeren modern rap çalışması.",
+    "tags": [
+     "rap",
+     "hiphop",
+     "türkçe rap"
+    ],
+    "model": "gemini-3.5-flash",
+    "v": 1
+   }
   },
   "mavi::kıyamet": {
    "title": "KIYAMET",
